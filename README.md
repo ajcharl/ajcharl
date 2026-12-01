@@ -14,12 +14,9 @@
 
 ## 👋 About me
 
-- 🎓 **Computer Science Honours (Co-op)** at **Carleton University**, graduating June 2027, CGPA 10.08/12.0 (A-)
+- 🎓 **Computer Science Honours (Co-op)** at **Carleton University**
 - 🏅 **Dean's List** 2025/2026
-- 🏠 **Software Developer at [NextRoom](https://nextroom.ca)**: built a multi-agent RAG system with LlamaIndex and Gemini on Vertex AI for a student housing platform, deployed on GCP (Cloud Run + App Engine)
-- 📋 **JobTrackr**: full-stack tool that automatically tracks job applications from 3 platforms, 1,200+ records in PostgreSQL
-- ⚽ **MatchIQ**: Random Forest soccer predictor trained on 43,700+ matches, 52.6% accuracy on a strict time-based split
-- 🧪 I care about testing, debugging and clean, documented code
+
 
 ## 🔗 Connect
 
