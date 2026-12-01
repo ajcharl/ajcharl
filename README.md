@@ -12,11 +12,6 @@
   <img src="assets/ticker.svg" alt="Software Developer at NextRoom.ca; Computer Science Co-op at Carleton University; Dean's List 2025/2026" width="100%"/>
 </p>
 
-## 👋 About me
-
-- 🎓 **Computer Science Honours (Co-op)** at **Carleton University**
-- 🏅 **Dean's List** 2025/2026
-
 
 ## 🔗 Connect
 
