@@ -1,11 +1,15 @@
 <!-- Green terminal theme. -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:06090F,100:00FF6A&text=Charles%20Ajie&fontColor=FFFFFF&fontSize=50&fontAlignY=38&desc=Computer%20Science%20%40%20Carleton%20University&descAlignY=60&descSize=18" alt="Charles Ajie, Computer Science at Carleton University" width="100%"/>
+  <img src="assets/banner.svg" alt="Charles Ajie, Computer Science at Carleton University, on a green circuit board" width="100%"/>
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Silkscreen&size=30&duration=2800&pause=1200&color=00FF6A&background=06090F&center=true&vCenter=true&width=1200&height=70&lines=HI%2C+I'M+CHARLES+AJIE;COMPUTER+SCIENCE+%40+CARLETON;SOFTWARE+DEVELOPER+%40+NEXTROOM;PYTHON+%C2%B7+JAVASCRIPT+%C2%B7+JAVA;BUILDING+WITH+AI+%26+FULL-STACK" alt="Hi, I'm Charles Ajie" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="assets/ticker.svg" alt="Software Developer at NextRoom.ca; Computer Science Co-op at Carleton University; Dean's List 2025/2026" width="100%"/>
 </p>
 
 ## 👋 About me
@@ -90,6 +94,14 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
   <img src="https://img.shields.io/badge/Agile%2FScrum-06090F?style=for-the-badge&logoColor=00FF6A" alt="Agile/Scrum"/>
+</p>
+
+## ⚛️ Stack reactor
+
+Languages on the inner ring, frameworks and data in the middle, cloud and tools on the outside.
+
+<p align="center">
+  <img src="assets/stack.svg" alt="My tech stack as rings of skills orbiting a glowing green reactor core" width="100%"/>
 </p>
 
 ## 🚀 Featured projects
