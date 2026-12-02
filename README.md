@@ -5,13 +5,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Silkscreen&size=30&duration=2800&pause=1200&color=00FF6A&background=06090F&center=true&vCenter=true&width=1200&height=70&lines=HI%2C+I'M+CHARLES+AJIE;COMPUTER+SCIENCE+%40+CARLETON;SOFTWARE+DEVELOPER+%40+NEXTROOM;PYTHON+%C2%B7+JAVASCRIPT+%C2%B7+JAVA;BUILDING+WITH+AI+%26+FULL-STACK" alt="Hi, I'm Charles Ajie" width="100%"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Silkscreen&size=30&duration=2800&pause=1200&color=00FF6A&background=06090F&center=true&vCenter=true&width=1200&height=70&lines=HI%2C+I'M+CHARLES+AJIE;COMPUTER+SCIENCE+%40+CARLETON;SOFTWARE+DEVELOPER+%40+NEXTROOM;PYTHON+%C2%B7+JAVASCRIPT+%C2%B7+JAVA;FULL-STACK+%26+AI+DEVELOPER" alt="Hi, I'm Charles Ajie" width="100%"/>
 </p>
 
 <p align="center">
   <img src="assets/ticker.svg" alt="Software Developer at NextRoom.ca; Computer Science Co-op at Carleton University; Dean's List 2025/2026" width="100%"/>
 </p>
-
 
 ## 🔗 Connect
 
@@ -114,8 +113,7 @@ Languages on the inner ring, frameworks and data in the middle, cloud and tools 
 ## 📊 Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ajcharl&show_icons=true&hide_border=true&bg_color=06090F&title_color=00FF6A&icon_color=00FF6A&text_color=C9D1D9" alt="GitHub stats" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajcharl&layout=compact&hide_border=true&bg_color=06090F&title_color=00FF6A&text_color=C9D1D9" alt="Top languages" height="170"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ajcharl&hide_border=true&background=06090F&ring=00FF6A&fire=00FF6A&currStreakLabel=00FF6A&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=555555" alt="GitHub streak" height="170"/>
 </p>
 
 <p align="center">
